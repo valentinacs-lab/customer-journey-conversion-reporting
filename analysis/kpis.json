@@ -1,0 +1,21 @@
+{
+ "contactos": 9000,
+ "contactados": 7948,
+ "citas": 2494,
+ "asistieron": 1888,
+ "ganados": 960,
+ "conv": 0.10666666666666667,
+ "ingresos": 397829.22,
+ "ticket": 414.40543749999995,
+ "resp_mediana": 109.55,
+ "pct_resp_gt1h": 0.6455555555555555,
+ "pct_after_hours": 0.6121111111111112,
+ "conv_le15": 0.2748015873015873,
+ "conv_gt4h": 0.025725836089672913,
+ "conv_after": 0.08785623525140679,
+ "conv_in": 0.1363506158693784,
+ "resp_after": 222.1,
+ "resp_in": 36.3,
+ "extra_sales": 518.3638863428048,
+ "extra_rev": 214812.81310409028
+}
