@@ -1,0 +1,12 @@
+// Tabla: Leads (data/leads.csv)
+Contactos := COUNTROWS ( Leads )
+Ventas := SUM ( Leads[won] )
+Conversion % := DIVIDE ( [Ventas], [Contactos] )
+Cita % := DIVIDE ( SUM ( Leads[appointment_booked] ), [Contactos] )
+Asistencia % := DIVIDE ( SUM ( Leads[attended] ), SUM ( Leads[appointment_booked] ) )
+Mediana Respuesta (min) := MEDIAN ( Leads[first_response_min] )
+% Respuesta > 1h := DIVIDE ( COUNTROWS ( FILTER ( Leads, Leads[first_response_min] > 60 ) ), [Contactos] )
+Ingresos := SUM ( Leads[revenue] )
+Ticket Promedio := DIVIDE ( [Ingresos], [Ventas] )
+Tramo Respuesta := SWITCH ( TRUE (), SELECTEDVALUE ( Leads[first_response_min] ) <= 15, "≤15 min", SELECTEDVALUE ( Leads[first_response_min] ) <= 60, "15–60 min", SELECTEDVALUE ( Leads[first_response_min] ) <= 240, "1–4 h", ">4 h" )
+// Recomendado: crear Tramo Respuesta como columna calculada en Leads.
